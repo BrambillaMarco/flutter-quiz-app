@@ -1,6 +1,6 @@
 //return some text widgets
 import 'package:flutter/material.dart';
-import 'answer_button.dart';
+import '../widgets/answer_button.dart';
 import 'package:adv_basics/data/questions.dart';
 import 'package:google_fonts/google_fonts.dart';
 

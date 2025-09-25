@@ -1,9 +1,9 @@
 //return material app
 import 'package:adv_basics/data/questions.dart';
-import 'package:adv_basics/questions_screen.dart';
+import 'package:adv_basics/screens/questions_screen.dart';
 import 'package:flutter/material.dart';
-import 'start_screen.dart';
-import 'results_screen.dart';
+import 'screens/start_screen.dart';
+import 'screens/results_screen.dart';
 
 class Quiz extends StatefulWidget {
   const Quiz({super.key});
@@ -71,8 +71,8 @@ class _QuizState extends State<Quiz> {
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
               colors: [
-                Color.fromARGB(31, 205, 51, 222),
-                Color.fromARGB(255, 240, 126, 221),
+                Color.fromARGB(31, 208, 133, 216),
+                Color.fromARGB(255, 212, 92, 192),
               ],
             ),
           ),
